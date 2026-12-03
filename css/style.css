@@ -63,7 +63,7 @@ body {
 .logo { text-decoration: none; color: var(--navy); }
 .logo-text { font-family: Georgia, "Times New Roman", Times, serif; font-weight: 700; font-size: 24px; letter-spacing: 0.01em; }
 .logo-amp { color: var(--gold); }
-.header-phone { color: #122a48; font-size: 16px; font-weight: 600; }
+.header-phone { color: #007b39; font-size: 20px; font-weight: 700; }
 .logo-size { width: 115px; }
 .hero-video { margin: 0 0 24px; }
 
